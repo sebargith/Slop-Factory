@@ -1,0 +1,24 @@
+# Solo la app base. Ver CLAUDE.md / AGENTS.md: nada de prompts, proyectos, sesiones ni datos personales.
+*
+
+!.gitignore
+!CLAUDE.md
+!AGENTS.md
+!Abrir.cmd
+
+!outputs/
+outputs/*
+!outputs/SlopFactory/
+!outputs/SlopFactory/**
+
+!work/
+work/*
+!work/package.json
+!work/package-lock.json
+!work/test.cjs
+!work/continuidad.mjs
+!work/console-test.mjs
+
+*.db
+*.db-*
+*.log
